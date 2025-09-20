@@ -118,4 +118,32 @@ document.write("<br><br><h2>K-Electric bill</h2><p> Customer Name : ",customerNa
     ,Netamount,"</p><p>Late Payment Surcharge : ",latePaymentSurcharge,
     "</p><p> Gross Amount Payable (after Due Date) : ",grossAmount,"</p>");
 
+// ch=35 FUNCTION
+
+// 1)
+function date() {
+    var date = new Date();
+document.write(date);
+};
+date();
+
+// 2)
+
+function greets() {
+    var firstN=prompt("Enter first name");
+    var lastN=prompt("Enter last name");
+    var combine=firstN+lastN;
+    alert("Hello ! ",combine);
+};
+greets();
+
+// 3)
+
+function sum() {
+    var num1=+prompt("Enter first number for sum");
+    var num2=+prompt("Enter second number for sum");
+    alert(num1+num2);
+};
+sum();
+
 // END
